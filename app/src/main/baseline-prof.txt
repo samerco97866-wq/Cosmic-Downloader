@@ -1,0 +1,21 @@
+# Baseline Profile for Cosmic Downloader
+# Guides ART ahead-of-time compilation for cold start, scrolling, and download coordination.
+
+HSPLcom/example/MiqassApp;->**(**)**
+HSPLcom/example/MainActivity;->**(**)**
+HSPLcom/example/ui/viewmodel/MainViewModel;->**(**)**
+HSPLcom/example/ui/components/ThreeDComponentsKt;->**(**)**
+HSPLcom/example/ui/components/OptionsSheetContentKt;->**(**)**
+HSPLcom/example/ui/components/PlaylistOptionsContentKt;->**(**)**
+HSPLcom/example/ui/screens/HomeScreenKt;->**(**)**
+HSPLcom/example/ui/screens/HistoryScreenKt;->**(**)**
+HSPLcom/example/ui/screens/TrashScreenKt;->**(**)**
+HSPLcom/example/ui/screens/CookiesScreenKt;->**(**)**
+HSPLcom/example/ui/screens/SettingsScreenKt;->**(**)**
+HSPLcom/example/ui/screens/SplashScreenKt;->**(**)**
+HSPLcom/example/ui/share/ShareOverlayActivity;->**(**)**
+HSPLcom/example/service/DownloadCoordinator;->**(**)**
+HSPLcom/example/service/DownloadRequestBuilder;->**(**)**
+HSPLcom/example/service/DownloadForegroundService;->**(**)**
+HSPLcom/example/data/local/PreferencesRepository;->**(**)**
+HSPLcom/example/data/security/EncryptedCookieStore;->**(**)**

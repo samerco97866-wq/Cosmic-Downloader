@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Downloader",
+  "description": "On-device video and audio downloader & precision segment trimmer powered by yt-dlp and FFmpeg for YouTube, TikTok, Facebook, Instagram, X, and hundreds of sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

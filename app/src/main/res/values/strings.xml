@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cosmic Downloader</string>
+    <string name="share_sheet_title">Cosmic Downloader</string>
+    <string name="developer_name">Samer Mohamed Zakaria</string>
+    <string name="splash_tagline">Precision On-Device Media Downloader</string>
+    <string name="splash_by">Developed by</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Download</string>
+    <string name="nav_history">Library</string>
+    <string name="nav_cookies">Accounts</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home / Main Screen -->
+    <string name="home_headline">Download &amp; Clip Media</string>
+    <string name="home_subtitle">Runs 100% on your phone connection</string>
+    <string name="url_input_hint">Paste video or audio link...</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_fetch">Inspect</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_download">Download Now</string>
+    <string name="btn_download_segment">Download Segment</string>
+    <string name="btn_open_file">Open</string>
+    <string name="btn_share_file">Share</string>
+    <string name="fetching_info">Inspecting link on-device...</string>
+    <string name="engine_initializing">Preparing yt-dlp &amp; FFmpeg engine...</string>
+    <string name="other_site_prefix">Other site</string>
+    <string name="tab_video">Video</string>
+    <string name="tab_audio">Audio</string>
+    <string name="select_quality">Select Quality</string>
+    <string name="select_audio_format">Select Audio Format</string>
+    <string name="approx_prefix">≈</string>
+    <string name="unknown_size">Size unknown</string>
+    <string name="best_quality">Best</string>
+
+    <!-- Segment / Duration Trimmer -->
+    <string name="total_duration_label">Total duration</string>
+    <string name="seconds_unit">sec</string>
+    <string name="segment_toggle">Download a segment only</string>
+    <string name="segment_full_hint">Full media will be downloaded</string>
+    <string name="segment_from">From</string>
+    <string name="segment_to">To</string>
+    <string name="selected_length">Selected</string>
+    <string name="estimated_segment_size">Est. size</string>
+    <string name="fine_precision">0.5s precision</string>
+    <string name="zoom_timeline">Zoom</string>
+    <string name="set_start_here">Start here</string>
+    <string name="set_end_here">End here</string>
+    <string name="preset_first_10s">First 10s</string>
+    <string name="preset_first_30s">First 30s</string>
+    <string name="preset_first_1m">First 1m</string>
+    <string name="preset_last_1m">Last 1m</string>
+    <string name="preset_full">Full</string>
+    <string name="preview_start_frame">Start</string>
+    <string name="preview_end_frame">End</string>
+    <string name="accurate_cuts_label">Frame-accurate re-encode cuts</string>
+    <string name="accurate_cuts_hint">Slower but exact; off uses fast stream copy where possible</string>
+    <string name="err_end_before_start">End time must be after start time.</string>
+    <string name="err_out_of_bounds">Time must stay within 0 and %1$s.</string>
+    <string name="err_invalid_time_format">Enter SS, MM:SS, or HH:MM:SS</string>
+    <string name="scrub_preview_label">Preview cursor</string>
+
+    <!-- Active Downloads & Notifications -->
+    <string name="active_downloads">Active Queue</string>
+    <string name="download_started">Download started</string>
+    <string name="download_queued">Added to download queue</string>
+    <string name="download_completed">Saved to %1$s</string>
+    <string name="download_cancelled">Download cancelled</string>
+    <string name="download_failed">Download failed</string>
+    <string name="notif_channel_name">Media Downloads</string>
+    <string name="notif_channel_desc">Shows download progress, speed, and completion alerts</string>
+    <string name="notif_preparing">Preparing download...</string>
+    <string name="notif_merging">Trimming &amp; merging with FFmpeg...</string>
+    <string name="notif_saving">Saving to device gallery...</string>
+    <string name="notif_complete_title">Download complete</string>
+    <string name="notif_failed_title">Download failed</string>
+    <string name="folder_movies">Movies/Cosmic Downloader</string>
+    <string name="folder_music">Music/Cosmic Downloader</string>
+    <string name="permission_notif_title">Allow Notifications</string>
+    <string name="permission_notif_desc">Required to display background download progress and speed.</string>
+    <string name="permission_notif_btn">Allow</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Saved Library</string>
+    <string name="history_empty_title">No downloads yet</string>
+    <string name="history_empty_desc">Paste a link or share from YouTube, TikTok, Instagram, Facebook, or X to start downloading.</string>
+    <string name="history_delete">Delete record</string>
+    <string name="history_clear_all">Clear History</string>
+    <string name="history_type_video">Video</string>
+    <string name="history_type_audio">Audio</string>
+    <string name="history_segment_badge">Clip %1$s</string>
+
+    <!-- Cookies / Accounts Screen -->
+    <string name="cookies_title">Private Access &amp; Cookies</string>
+    <string name="cookies_explain">Only needed for private posts, age-restricted videos, or \"login required\" errors. Cookies stay AES-encrypted on your device and are sent only to that site via yt-dlp.</string>
+    <string name="cookies_signin_title">Sign in via In-App Browser</string>
+    <string name="cookies_save_btn">Capture &amp; Encrypt Cookies</string>
+    <string name="cookies_manual_title">Or Paste Netscape cookies.txt</string>
+    <string name="cookies_manual_hint"># Netscape HTTP Cookie File...</string>
+    <string name="cookies_save_manual">Save Encrypted Cookies</string>
+    <string name="cookies_saved_badge">Saved (%1$d cookies)</string>
+    <string name="cookies_none_badge">No cookies saved</string>
+    <string name="cookies_delete_btn">Delete Cookies</string>
+    <string name="cookies_delete_all">Delete All Cookies</string>
+    <string name="cookies_captured_toast">Cookies encrypted &amp; saved for %1$s</string>
+    <string name="cookies_empty_toast">No cookies found yet. Finish logging in first.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance &amp; Language</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_reduce_3d">Reduce 3D effects</string>
+    <string name="settings_reduce_3d_hint">Simpler flat surfaces for smoother scrolling on older devices</string>
+    <string name="settings_reduce_3d_auto">Enabled automatically after detecting slow frames</string>
+    <string name="settings_language">App Language</string>
+    <string name="lang_arabic">العربية (Arabic)</string>
+    <string name="lang_english">English</string>
+    <string name="settings_defaults">Download Defaults</string>
+    <string name="settings_default_mode">Default Tab</string>
+    <string name="settings_default_video_q">Default Video Resolution</string>
+    <string name="settings_default_audio_f">Default Audio Format</string>
+    <string name="settings_engine">Downloader Engine (yt-dlp)</string>
+    <string name="settings_engine_desc">Platforms update their players frequently. Updating yt-dlp keeps extractors working without reinstalling the app.</string>
+    <string name="settings_update_now">Update Downloader Engine</string>
+    <string name="settings_updating">Updating yt-dlp...</string>
+    <string name="settings_updated">Engine updated successfully</string>
+    <string name="settings_up_to_date">Already on latest yt-dlp</string>
+    <string name="settings_update_failed">Update failed: %1$s</string>
+    <string name="settings_auto_update">Auto-update periodically</string>
+    <string name="settings_wifi_only">Update on Wi-Fi only</string>
+    <string name="settings_last_updated">Last checked: %1$s</string>
+    <string name="settings_never">Never</string>
+    <string name="settings_support">Contact &amp; About</string>
+    <string name="settings_whatsapp">Contact us on WhatsApp</string>
+    <string name="settings_whatsapp_sub">+249 90 661 0859</string>
+    <string name="settings_about_dev">Developer: Samer Mohamed Zakaria</string>
+    <string name="settings_version">Version %1$s (On-Device yt-dlp + FFmpeg)</string>
+    <string name="settings_legal_title">Copyright &amp; Fair Use Notice</string>
+    <string name="settings_legal_body">Respect each platform\'s terms of service and copyright laws. Only download content you created or have permission to save.</string>
+
+    <!-- Supported Platforms Dialog/Section -->
+    <string name="supported_sites_label">Supports 1000+ sites via yt-dlp</string>
+
+    <!-- Specific Errors -->
+    <string name="err_no_url">No valid web link found. Copy or share a link starting with http:// or https://.</string>
+    <string name="err_no_internet">No internet connection. Check Wi-Fi or mobile data.</string>
+    <string name="err_drm">This content is DRM-protected (paid/encrypted stream) and cannot be downloaded.</string>
+    <string name="err_login_required">Login required or private content. Sign in from the Accounts tab to save cookies.</string>
+    <string name="err_private">This video is private or deleted.</string>
+    <string name="err_geo_blocked">This media is blocked in your region or rate-limited. Try again shortly.</string>
+    <string name="err_unsupported">This site or link format is not supported by yt-dlp extractors.</string>
+    <string name="err_rate_limited">Platform temporarily rate-limited requests. Wait a moment or sign in via Accounts.</string>
+    <string name="err_quality_unavailable">Selected quality (%1$s) is unavailable for this video. Please inspect again to pick an available format.</string>
+    <string name="err_generic">Could not process link: %1$s</string>
+    <string name="hint_add_cookies">Open Accounts</string>
+
+    <!-- Progressive Inspection & Caching -->
+    <string name="inspect_loading_formats">Loading formats &amp; sizes...</string>
+    <string name="inspect_cached_badge">Cached (%1$d ms)</string>
+    <string name="inspect_timing_badge">Preview %1$s • Formats %2$s</string>
+    <string name="btn_start_download">Start Download</string>
+    <string name="btn_copy_error">Copy error details</string>
+    <string name="error_details_copied">Error details copied</string>
+    <string name="show_error_details">Error log</string>
+    <string name="audio_bitrate_honest_note">Best source audio: %1$d kbps (%2$s). Higher target bitrates ensure format compatibility without creating extra detail beyond the source.</string>
+    <string name="audio_source_badge">Source ~%1$d kbps %2$s</string>
+
+    <!-- Download States & Controls -->
+    <string name="state_starting">Starting…</string>
+    <string name="state_queued">Queued</string>
+    <string name="state_downloading">Downloading</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_waiting_network">Waiting for network</string>
+    <string name="state_processing">Processing (FFmpeg)</string>
+    <string name="stage_merging">Merging…</string>
+    <string name="stage_converting">Converting…</string>
+    <string name="stage_trimming">Trimming…</string>
+    <string name="stage_saving">Saving…</string>
+    <string name="state_completed">Completed</string>
+    <string name="state_failed">Failed</string>
+    <string name="state_cancelled">Cancelled</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_pause_all">Pause all</string>
+    <string name="btn_resume_all">Resume all</string>
+    <string name="btn_cancel_all">Cancel all</string>
+    <string name="btn_move_to_top">Move to top</string>
+    <string name="queue_slots_badge">%1$d/%2$d active</string>
+    <string name="settings_concurrent_downloads">Simultaneous downloads</string>
+    <string name="settings_concurrent_hint">Balance speed, battery, and stability. Connections per file adjust automatically.</string>
+    <string name="notif_group_summary_active">%1$d downloading • %2$d queued</string>
+    <string name="notif_group_summary_paused">%1$d paused</string>
+    <string name="notif_group_summary_waiting">%1$d waiting for network</string>
+    <string name="eta_remaining">ETA %1$s</string>
+    <string name="verified_video_badge">Downloaded: %1$s</string>
+    <string name="verified_audio_badge">Audio: %1$s</string>
+    <string name="start_latency_badge">Started in %1$d ms</string>
+    <string name="segment_resume_note">Note: Full downloads resume from exact byte offset. Trimmed segments restart cleanly if interrupted during FFmpeg cutting.</string>
+
+    <!-- Trash Screen & Delete Confirmation -->
+    <string name="nav_trash">Trash</string>
+    <string name="trash_title">Trash</string>
+    <string name="trash_empty_title">Trash is empty</string>
+    <string name="trash_empty_desc">Deleted downloads stay here so you can restore or re-download them anytime.</string>
+    <string name="trash_empty_action">Empty Trash</string>
+    <string name="trash_restore">Restore</string>
+    <string name="trash_delete_forever">Delete Forever</string>
+    <string name="trash_redownload_same">Re-download (%1$s)</string>
+    <string name="trash_choose_options">Choose Options</string>
+    <string name="delete_dialog_title">Move to Trash?</string>
+    <string name="delete_dialog_body">The link and details will be kept in Trash so you can re-download later.</string>
+    <string name="delete_also_phone_file">Also delete the downloaded file from phone storage</string>
+    <string name="btn_move_to_trash">Move to Trash</string>
+    <string name="moved_to_trash_toast">Moved to Trash</string>
+    <string name="restored_toast">Restored to Library</string>
+    <string name="empty_trash_confirm_title">Empty Trash?</string>
+    <string name="empty_trash_confirm_body">All items in Trash will be permanently removed.</string>
+
+    <!-- Platforms -->
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_instagram">Instagram</string>
+    <string name="platform_x">X (Twitter)</string>
+    <string name="platform_reddit">Reddit</string>
+    <string name="platform_vimeo">Vimeo</string>
+    <string name="platform_dailymotion">Dailymotion</string>
+    <string name="platform_twitch">Twitch</string>
+    <string name="platform_pinterest">Pinterest</string>
+    <string name="platform_snapchat">Snapchat</string>
+    <string name="platform_linkedin">LinkedIn</string>
+    <string name="platform_threads">Threads</string>
+    <string name="platform_likee">Likee</string>
+    <string name="platform_bilibili">Bilibili</string>
+    <string name="platform_vk">VK</string>
+    <string name="platform_rumble">Rumble</string>
+    <string name="platform_soundcloud">SoundCloud</string>
+    <string name="platform_telegram">Telegram</string>
+
+    <!-- Optimistic Options & Playlists -->
+    <string name="processing_quiet">Processing…</string>
+    <string name="mode_single_video">This video only</string>
+    <string name="mode_whole_playlist">Whole playlist</string>
+    <string name="playlist_select_all">Select all</string>
+    <string name="playlist_deselect_all">Deselect all</string>
+    <string name="playlist_selected_summary">%1$d selected • %2$s</string>
+    <string name="playlist_selected_count_only">%1$d selected</string>
+    <string name="playlist_available_count">%1$d of %2$d</string>
+    <string name="playlist_max_quality">Max: %1$s</string>
+    <string name="playlist_lower_than_selected">Lower quality</string>
+    <string name="playlist_missing_audio">No audio stream</string>
+    <string name="playlist_missing_video">Audio only</string>
+    <string name="playlist_status_deleted">Deleted</string>
+    <string name="playlist_status_private">Private</string>
+    <string name="playlist_status_age">Age-restricted</string>
+    <string name="playlist_status_unavailable">Unavailable</string>
+    <string name="playlist_capped_note">Showing first %1$d videos</string>
+    <string name="playlist_download_n">Download %1$d videos</string>
+    <string name="playlist_queued_toast">Added %1$d videos to queue</string>
+    <string name="playlist_group_progress">%1$d/%2$d done</string>
+    <string name="playlist_loading_list">Loading playlist items…</string>
+    <string name="playlist_items_badge">%1$d videos</string>
+</resources>

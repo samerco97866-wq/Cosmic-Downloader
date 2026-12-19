@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cosmic Downloader</string>
+    <string name="share_sheet_title">Cosmic Downloader</string>
+    <string name="developer_name">سامر محمد زكريا</string>
+    <string name="splash_tagline">تنزيل وقصّ الوسائط من جهازك مباشرة</string>
+    <string name="splash_by">تطوير</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">التنزيل</string>
+    <string name="nav_history">المكتبة</string>
+    <string name="nav_cookies">الحسابات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home / Main Screen -->
+    <string name="home_headline">نزّل واقطع الوسائط</string>
+    <string name="home_subtitle">يعمل 100% من اتصال هاتفك دون خادم وسيط</string>
+    <string name="url_input_hint">ألصق رابط الفيديو أو الصوت...</string>
+    <string name="btn_paste">لصق</string>
+    <string name="btn_fetch">فحص الرابط</string>
+    <string name="btn_clear">مسح</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_ok">موافق</string>
+    <string name="btn_close">إغلاق</string>
+    <string name="btn_download">تنزيل الآن</string>
+    <string name="btn_download_segment">تنزيل المقطع المحدد</string>
+    <string name="btn_open_file">فتح</string>
+    <string name="btn_share_file">مشاركة</string>
+    <string name="fetching_info">جاري فحص الرابط على الجهاز...</string>
+    <string name="engine_initializing">جاري تهيئة محرك yt-dlp و FFmpeg...</string>
+    <string name="other_site_prefix">موقع آخر</string>
+    <string name="tab_video">فيديو</string>
+    <string name="tab_audio">صوت</string>
+    <string name="select_quality">اختر الدقة</string>
+    <string name="select_audio_format">اختر صيغة الصوت</string>
+    <string name="approx_prefix">≈</string>
+    <string name="unknown_size">الحجم غير محدد</string>
+    <string name="best_quality">الأفضل</string>
+
+    <!-- Segment / Duration Trimmer -->
+    <string name="total_duration_label">المدة الكاملة</string>
+    <string name="seconds_unit">ثانية</string>
+    <string name="segment_toggle">تنزيل مقطع محدد فقط</string>
+    <string name="segment_full_hint">سيتم تنزيل الملف بالكامل</string>
+    <string name="segment_from">من</string>
+    <string name="segment_to">إلى</string>
+    <string name="selected_length">المحدد</string>
+    <string name="estimated_segment_size">الحجم التقديري</string>
+    <string name="fine_precision">دقة 0.5 ث</string>
+    <string name="zoom_timeline">تكبير</string>
+    <string name="set_start_here">البداية هنا</string>
+    <string name="set_end_here">النهاية هنا</string>
+    <string name="preset_first_10s">أول 10ث</string>
+    <string name="preset_first_30s">أول 30ث</string>
+    <string name="preset_first_1m">أول دقيقة</string>
+    <string name="preset_last_1m">آخر دقيقة</string>
+    <string name="preset_full">الكل</string>
+    <string name="preview_start_frame">البداية</string>
+    <string name="preview_end_frame">النهاية</string>
+    <string name="accurate_cuts_label">قصّ دقيق بالإطار (إعادة ترميز)</string>
+    <string name="accurate_cuts_hint">أدق بالثانية لكن أبطأ؛ إيقافه يستخدم النسخ السريع متى أمكن</string>
+    <string name="err_end_before_start">يجب أن يكون وقت النهاية بعد وقت البداية.</string>
+    <string name="err_out_of_bounds">يجب أن يكون الوقت بين 0 و %1$s.</string>
+    <string name="err_invalid_time_format">أدخل ثواني أو MM:SS أو HH:MM:SS</string>
+    <string name="scrub_preview_label">مؤشر المعاينة</string>
+
+    <!-- Active Downloads & Notifications -->
+    <string name="active_downloads">قائمة التنزيلات النشطة</string>
+    <string name="download_started">بدأ التنزيل</string>
+    <string name="download_queued">تمت الإضافة لقائمة التنزيل</string>
+    <string name="download_completed">تم الحفظ في %1$s</string>
+    <string name="download_cancelled">تم إلغاء التنزيل</string>
+    <string name="download_failed">فشل التنزيل</string>
+    <string name="notif_channel_name">تنزيلات الوسائط</string>
+    <string name="notif_channel_desc">عرض نسبة التقدم والسرعة وإشعارات الاكتمال</string>
+    <string name="notif_preparing">جاري تجهيز التنزيل...</string>
+    <string name="notif_merging">جاري القص والدمج عبر FFmpeg...</string>
+    <string name="notif_saving">جاري الحفظ في الاستوديو...</string>
+    <string name="notif_complete_title">اكتمل التنزيل</string>
+    <string name="notif_failed_title">فشل التنزيل</string>
+    <string name="folder_movies">الأفلام/Cosmic Downloader</string>
+    <string name="folder_music">الموسيقى/Cosmic Downloader</string>
+    <string name="permission_notif_title">تفعيل الإشعارات</string>
+    <string name="permission_notif_desc">مطلوب لعرض شريط التقدم وسرعة التنزيل في الخلفية.</string>
+    <string name="permission_notif_btn">سماح</string>
+
+    <!-- History Screen -->
+    <string name="history_title">المكتبة المحفوظة</string>
+    <string name="history_empty_title">لا توجد تنزيلات بعد</string>
+    <string name="history_empty_desc">ألصق رابطاً أو شاركه من يوتيوب أو تيك توك أو فيسبوك أو إنستغرام أو X للبدء.</string>
+    <string name="history_delete">حذف السجل</string>
+    <string name="history_clear_all">مسح السجل</string>
+    <string name="history_type_video">فيديو</string>
+    <string name="history_type_audio">صوت</string>
+    <string name="history_segment_badge">مقطع %1$s</string>
+
+    <!-- Cookies / Accounts Screen -->
+    <string name="cookies_title">الوصول الخاص وملفات الكوكيز</string>
+    <string name="cookies_explain">تُستخدم فقط للمحتوى الخاص أو المقيد بالعمر أو عند ظهور خطأ «يتطلب تسجيل الدخول». تُحفظ الكوكيز مشفّرة على جهازك ولا تُرسل إلا للمنصة عبر yt-dlp.</string>
+    <string name="cookies_signin_title">تسجيل الدخول عبر المتصفح الداخلي</string>
+    <string name="cookies_save_btn">حفظ وتشفير الكوكيز</string>
+    <string name="cookies_manual_title">أو لصق ملف cookies.txt بصيغة Netscape</string>
+    <string name="cookies_manual_hint"># Netscape HTTP Cookie File...</string>
+    <string name="cookies_save_manual">حفظ الكوكيز المشفّرة</string>
+    <string name="cookies_saved_badge">محفوظ (%1$d كوكيز)</string>
+    <string name="cookies_none_badge">لا توجد كوكيز محفوظة</string>
+    <string name="cookies_delete_btn">حذف الكوكيز</string>
+    <string name="cookies_delete_all">حذف جميع الكوكيز</string>
+    <string name="cookies_captured_toast">تم تشفير وحفظ كوكيز %1$s</string>
+    <string name="cookies_empty_toast">لم يُعثر على كوكيز بعد. أكمل تسجيل الدخول أولاً.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر واللغة</string>
+    <string name="settings_dark_mode">الوضع الداكن</string>
+    <string name="settings_reduce_3d">تقليل التأثيرات ثلاثية الأبعاد</string>
+    <string name="settings_reduce_3d_hint">أسطح أبسط لتمرير أكثر سلاسة على الأجهزة الأقدم</string>
+    <string name="settings_reduce_3d_auto">تم التفعيل تلقائياً بعد رصد إطارات بطيئة</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English (الإنجليزية)</string>
+    <string name="settings_defaults">إعدادات التنزيل الافتراضية</string>
+    <string name="settings_default_mode">التبويب الافتراضي</string>
+    <string name="settings_default_video_q">دقة الفيديو الافتراضية</string>
+    <string name="settings_default_audio_f">صيغة الصوت الافتراضية</string>
+    <string name="settings_engine">محرك التنزيل (yt-dlp)</string>
+    <string name="settings_engine_desc">تغيّر المنصات أنظمتها باستمرار، لذا تحديث المحرك يضمن استمرار العمل دون إعادة تثبيت التطبيق.</string>
+    <string name="settings_update_now">تحديث محرك التنزيل</string>
+    <string name="settings_updating">جاري تحديث yt-dlp...</string>
+    <string name="settings_updated">تم تحديث المحرك بنجاح</string>
+    <string name="settings_up_to_date">المحرك على أحدث إصدار بالفعل</string>
+    <string name="settings_update_failed">فشل التحديث: %1$s</string>
+    <string name="settings_auto_update">تحديث تلقائي دوري</string>
+    <string name="settings_wifi_only">التحديث عبر الواي فاي فقط</string>
+    <string name="settings_last_updated">آخر فحص: %1$s</string>
+    <string name="settings_never">أبداً</string>
+    <string name="settings_support">التواصل وحول التطبيق</string>
+    <string name="settings_whatsapp">تواصل معنا عبر واتساب</string>
+    <string name="settings_whatsapp_sub">+249 90 661 0859</string>
+    <string name="settings_about_dev">المطوّر: سامر محمد زكريا</string>
+    <string name="settings_version">الإصدار %1$s (محرك yt-dlp و FFmpeg محلي)</string>
+    <string name="settings_legal_title">تنبيه حقوق النشر والاستخدام</string>
+    <string name="settings_legal_body">يرجى احترام شروط كل منصة وقوانين حقوق النشر، وتنزيل المحتوى المصرح لك باستخدامه فقط.</string>
+
+    <!-- Supported Platforms -->
+    <string name="supported_sites_label">يدعم أكثر من 1000 موقع عبر yt-dlp</string>
+
+    <!-- Specific Errors -->
+    <string name="err_no_url">لم يُعثر على رابط صالح. انسخ أو شارك رابطاً يبدأ بـ http:// أو https://.</string>
+    <string name="err_no_internet">لا يوجد اتصال بالإنترنت. تحقق من الواي فاي أو بيانات الهاتف.</string>
+    <string name="err_drm">هذا المحتوى محمي بتقنية DRM (مشفر/مدفوع) ولا يمكن تنزيله.</string>
+    <string name="err_login_required">المحتوى خاص أو يتطلب تسجيل الدخول. سجّل دخولك من تبويب الحسابات لحفظ الكوكيز.</string>
+    <string name="err_private">هذا الفيديو خاص أو تم حذفه.</string>
+    <string name="err_geo_blocked">المحتوى محجوب في منطقتك أو تم تقييده مؤقتاً. حاول لاحقاً.</string>
+    <string name="err_unsupported">هذا الموقع أو صيغة الرابط غير مدعومة حالياً في yt-dlp.</string>
+    <string name="err_rate_limited">قيّدت المنصة الطلبات مؤقتاً. انتظر قليلاً أو سجّل الدخول من تبويب الحسابات.</string>
+    <string name="err_quality_unavailable">الجودة المحددة (%1$s) غير متوفرة لهذا الفيديو. يرجى فحص الرابط مجدداً لاختيار صيغة متاحة.</string>
+    <string name="err_generic">تعذّر معالجة الرابط: %1$s</string>
+    <string name="hint_add_cookies">فتح الحسابات</string>
+
+    <!-- Progressive Inspection & Caching -->
+    <string name="inspect_loading_formats">جاري جلب الصيغ والأحجام...</string>
+    <string name="inspect_cached_badge">من الذاكرة المؤقتة (%1$d مللي ث)</string>
+    <string name="inspect_timing_badge">المعاينة %1$s • الصيغ %2$s</string>
+    <string name="btn_start_download">بدء التنزيل</string>
+    <string name="btn_copy_error">نسخ تفاصيل الخطأ</string>
+    <string name="error_details_copied">تم نسخ تفاصيل الخطأ</string>
+    <string name="show_error_details">سجل الخطأ</string>
+    <string name="audio_bitrate_honest_note">أعلى صوت متاح بالمصدر: %1$d ك.بت/ث (%2$s). التحويل لمعدل بت أعلى يضمن توافق الصيغة فقط ولا يضيف تفاصيل غير موجودة في المصدر.</string>
+    <string name="audio_source_badge">المصدر ~%1$d ك.بت/ث %2$s</string>
+
+    <!-- Download States & Controls -->
+    <string name="state_starting">جاري البدء…</string>
+    <string name="state_queued">في الانتظار</string>
+    <string name="state_downloading">جاري التنزيل</string>
+    <string name="state_paused">متوقف مؤقتاً</string>
+    <string name="state_waiting_network">بانتظار الشبكة</string>
+    <string name="state_processing">جاري المعالجة (FFmpeg)</string>
+    <string name="stage_merging">جاري الدمج…</string>
+    <string name="stage_converting">جاري التحويل…</string>
+    <string name="stage_trimming">جاري القص…</string>
+    <string name="stage_saving">جاري الحفظ…</string>
+    <string name="state_completed">مكتمل</string>
+    <string name="state_failed">فشل</string>
+    <string name="state_cancelled">ملغى</string>
+    <string name="btn_pause">إيقاف مؤقت</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="btn_retry">إعادة المحاولة</string>
+    <string name="btn_pause_all">إيقاف الكل</string>
+    <string name="btn_resume_all">استئناف الكل</string>
+    <string name="btn_cancel_all">إلغاء الكل</string>
+    <string name="btn_move_to_top">نقل للأعلى</string>
+    <string name="queue_slots_badge">%1$d/%2$d نشط</string>
+    <string name="settings_concurrent_downloads">التنزيلات المتزامنة</string>
+    <string name="settings_concurrent_hint">موازنة السرعة والبطارية والاستقرار. يتم ضبط الاتصالات لكل ملف تلقائياً.</string>
+    <string name="notif_group_summary_active">%1$d قيد التنزيل • %2$d في الانتظار</string>
+    <string name="notif_group_summary_paused">%1$d متوقف مؤقتاً</string>
+    <string name="notif_group_summary_waiting">%1$d بانتظار الشبكة</string>
+    <string name="eta_remaining">المتبقي %1$s</string>
+    <string name="verified_video_badge">تم التنزيل: %1$s</string>
+    <string name="verified_audio_badge">الصوت: %1$s</string>
+    <string name="start_latency_badge">بدأ خلال %1$d مللي ث</string>
+    <string name="segment_resume_note">ملاحظة: التنزيلات الكاملة تستأنف من نفس النقطة تماماً. المقاطع المقصوصة قد تعيد البدء بسلام عند الانقطاع أثناء قص FFmpeg.</string>
+
+    <!-- Trash Screen & Delete Confirmation -->
+    <string name="nav_trash">المهملات</string>
+    <string name="trash_title">سلة المهملات</string>
+    <string name="trash_empty_title">سلة المهملات فارغة</string>
+    <string name="trash_empty_desc">تُحفظ التنزيلات المحذوفة هنا لتتمكن من استعادتها أو إعادة تنزيلها لاحقاً.</string>
+    <string name="trash_empty_action">إفراغ المهملات</string>
+    <string name="trash_restore">استعادة</string>
+    <string name="trash_delete_forever">حذف نهائي</string>
+    <string name="trash_redownload_same">إعادة التنزيل (%1$s)</string>
+    <string name="trash_choose_options">اختيار الجودة</string>
+    <string name="delete_dialog_title">نقل إلى المهملات؟</string>
+    <string name="delete_dialog_body">سيُحفظ الرابط والتفاصيل في سلة المهملات لإعادة التنزيل لاحقاً.</string>
+    <string name="delete_also_phone_file">حذف الملف المنزّل من ذاكرة الهاتف أيضاً</string>
+    <string name="btn_move_to_trash">نقل للمهملات</string>
+    <string name="moved_to_trash_toast">تم النقل إلى سلة المهملات</string>
+    <string name="restored_toast">تمت الاستعادة للمكتبة</string>
+    <string name="empty_trash_confirm_title">إفراغ سلة المهملات؟</string>
+    <string name="empty_trash_confirm_body">سيتم حذف جميع العناصر في سلة المهملات نهائياً.</string>
+
+    <!-- Platforms -->
+    <string name="platform_youtube">يوتيوب</string>
+    <string name="platform_tiktok">تيك توك</string>
+    <string name="platform_facebook">فيسبوك</string>
+    <string name="platform_instagram">إنستغرام</string>
+    <string name="platform_x">إكس (تويتر)</string>
+    <string name="platform_reddit">ريديت</string>
+    <string name="platform_vimeo">فيميو</string>
+    <string name="platform_dailymotion">ديلي موشن</string>
+    <string name="platform_twitch">تويتش</string>
+    <string name="platform_pinterest">بنترست</string>
+    <string name="platform_snapchat">سناب شات</string>
+    <string name="platform_linkedin">لينكدإن</string>
+    <string name="platform_threads">ثريدز</string>
+    <string name="platform_likee">لايكي</string>
+    <string name="platform_bilibili">بيلي بيلي</string>
+    <string name="platform_vk">في كي</string>
+    <string name="platform_rumble">رامبل</string>
+    <string name="platform_soundcloud">ساوند كلاود</string>
+    <string name="platform_telegram">تيليجرام</string>
+
+    <!-- Optimistic Options & Playlists -->
+    <string name="processing_quiet">جاري المعالجة…</string>
+    <string name="mode_single_video">هذا الفيديو فقط</string>
+    <string name="mode_whole_playlist">قائمة التشغيل كاملة</string>
+    <string name="playlist_select_all">تحديد الكل</string>
+    <string name="playlist_deselect_all">إلغاء الكل</string>
+    <string name="playlist_selected_summary">محدد %1$d • %2$s</string>
+    <string name="playlist_selected_count_only">محدد %1$d</string>
+    <string name="playlist_available_count">%1$d من %2$d</string>
+    <string name="playlist_max_quality">الأعلى: %1$s</string>
+    <string name="playlist_lower_than_selected">أقل من الجودة المختارة</string>
+    <string name="playlist_missing_audio">بلا مسار صوت</string>
+    <string name="playlist_missing_video">صوت فقط</string>
+    <string name="playlist_status_deleted">محذوف</string>
+    <string name="playlist_status_private">خاص</string>
+    <string name="playlist_status_age">مقيد بالعمر</string>
+    <string name="playlist_status_unavailable">غير متاح</string>
+    <string name="playlist_capped_note">يتم عرض أول %1$d فيديو</string>
+    <string name="playlist_download_n">تنزيل %1$d فيديو</string>
+    <string name="playlist_queued_toast">تمت إضافة %1$d فيديو للقائمة</string>
+    <string name="playlist_group_progress">اكتمل %1$d/%2$d</string>
+    <string name="playlist_loading_list">جاري تحميل عناصر القائمة…</string>
+    <string name="playlist_items_badge">%1$d فيديو</string>
+</resources>
